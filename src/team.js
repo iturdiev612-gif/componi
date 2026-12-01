@@ -1,0 +1,4 @@
+export const teamMembers = [
+ {id:'aitolgon',initials:'МА',name:{ru:'Маликова Айтолгон',en:'Aitolgon Malikova',ky:'Маликова Айтолгон'},role:{ru:'Начинающий Frontend developer',en:'Junior Frontend developer',ky:'Башталгыч Frontend developer'},education:{ru:'Выпускница Окурмэн IT академии',en:'Okurmen IT Academy graduate',ky:'Окурмэн IT академиясынын бүтүрүүчүсү'},skills:{ru:['Frontend','Лингвист английского языка'],en:['Frontend','English linguist'],ky:['Frontend','Англис тили лингвисти']}},
+ {id:'islam',initials:'ТИ',name:{ru:'Турдиев Ислам',en:'Islam Turdiev',ky:'Турдиев Ислам'},role:{ru:'Начинающий Frontend developer',en:'Junior Frontend developer',ky:'Башталгыч Frontend developer'},education:{ru:'Выпускник Окурмэн IT академии',en:'Okurmen IT Academy graduate',ky:'Окурмэн IT академиясынын бүтүрүүчүсү'},skills:{ru:['Frontend','Английский · B2'],en:['Frontend','English · B2'],ky:['Frontend','Англис тили · B2']}}
+];
